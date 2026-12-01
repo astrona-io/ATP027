@@ -14,7 +14,7 @@ metadata:
     computer with the Astrona CLI.
   version: "0.1.0"
   language: "en"
-  maturity: draft
+  maturity: alpha
   authors:
     - name: "Paris Nakita Kejser"
       email: "paris@astrona.io"
@@ -61,7 +61,7 @@ spec:
         - "What Is Podman?"
         - "Install Podman"
         - "First Look Around"
-      maturity: draft
+      maturity: alpha
       content:
         - ref: ATS142
           repository: "https://github.com/astrona-io/ATS142"
@@ -77,7 +77,7 @@ spec:
         - "Images And Registries"
         - "Coming From Docker"
         - "Cleaning Up"
-      maturity: draft
+      maturity: alpha
       content:
         - ref: ATS143
           repository: "https://github.com/astrona-io/ATS143"
@@ -92,7 +92,7 @@ spec:
         - "What Rootless Means"
         - "User Namespaces"
         - "Rootless Limits"
-      maturity: draft
+      maturity: alpha
       content:
         - ref: ATS144
           repository: "https://github.com/astrona-io/ATS144"
@@ -107,7 +107,7 @@ spec:
         - "Building With A Containerfile"
         - "Volumes And Bind Mounts"
         - "Secrets"
-      maturity: draft
+      maturity: alpha
       content:
         - ref: ATS145
           repository: "https://github.com/astrona-io/ATS145"
@@ -123,7 +123,7 @@ spec:
         - "Ports And Common Setups"
         - "What Is A Pod?"
         - "Working With Pods"
-      maturity: draft
+      maturity: alpha
       content:
         - ref: ATS146
           repository: "https://github.com/astrona-io/ATS146"
@@ -138,7 +138,7 @@ spec:
         - "Podman And Kubernetes YAML"
         - "Quadlet And systemd"
         - "Health Checks And Auto-Update"
-      maturity: draft
+      maturity: alpha
       content:
         - ref: ATS147
           repository: "https://github.com/astrona-io/ATS147"

@@ -20,12 +20,12 @@ manages.
 
 | Stage | Domain | Weight | Content | Status |
 | --- | --- | --- | --- | --- |
-| STG001 | Meet Podman | 10 % | [ATS142](https://github.com/astrona-io/ATS142) | Draft, labs not yet run with `astrona test` |
-| STG002 | Containers And Images | 20 % | [ATS143](https://github.com/astrona-io/ATS143) | Draft, labs not yet run with `astrona test` |
-| STG003 | Rootless Containers | 15 % | [ATS144](https://github.com/astrona-io/ATS144) | Draft, labs not yet run with `astrona test` |
-| STG004 | Building Images And Keeping Data | 15 % | [ATS145](https://github.com/astrona-io/ATS145) | Draft, labs not yet run with `astrona test` |
-| STG005 | Networking And Pods | 20 % | [ATS146](https://github.com/astrona-io/ATS146) | Draft, labs not yet run with `astrona test` |
-| STG006 | Toward Kubernetes And Services | 20 % | [ATS147](https://github.com/astrona-io/ATS147) | Draft, labs not yet run with `astrona test` |
+| STG001 | Meet Podman | 10 % | [ATS142](https://github.com/astrona-io/ATS142) | Alpha, labs not yet run with `astrona test` |
+| STG002 | Containers And Images | 20 % | [ATS143](https://github.com/astrona-io/ATS143) | Alpha, labs not yet run with `astrona test` |
+| STG003 | Rootless Containers | 15 % | [ATS144](https://github.com/astrona-io/ATS144) | Alpha, labs not yet run with `astrona test` |
+| STG004 | Building Images And Keeping Data | 15 % | [ATS145](https://github.com/astrona-io/ATS145) | Alpha, labs not yet run with `astrona test` |
+| STG005 | Networking And Pods | 20 % | [ATS146](https://github.com/astrona-io/ATS146) | Alpha, labs not yet run with `astrona test` |
+| STG006 | Toward Kubernetes And Services | 20 % | [ATS147](https://github.com/astrona-io/ATS147) | Alpha, labs not yet run with `astrona test` |
 
 Lab runtime: every playground and lab is a QEMU virtual machine with Fedora
 Cloud 45 (SELinux enforcing) and Podman 6.1.3 from the frozen Fedora 45
