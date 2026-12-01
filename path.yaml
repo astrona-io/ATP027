@@ -1,0 +1,146 @@
+apiVersion: content.astrona.io/v1alpha1
+kind: TrainingPath
+metadata:
+  id: ATP027
+  slug: podman
+  title: "Podman Fundamentals"
+  description: >-
+    The Podman Fundamentals track: one course per domain — what Podman is and
+    how to install it, running containers and working with images and
+    registries, rootless containers and user namespaces, building images and
+    keeping data, networks and pods, and the way toward Kubernetes YAML and
+    systemd services with Quadlet — with readings, ungraded playgrounds and
+    graded hands-on labs in a Fedora virtual machine that runs on your own
+    computer with the Astrona CLI.
+  version: "0.1.0"
+  language: "en"
+  maturity: draft
+  authors:
+    - name: "Paris Nakita Kejser"
+      email: "paris@astrona.io"
+      company: "Astrona.io"
+  tags:
+    - "Podman"
+    - "Containers"
+    - "Rootless"
+    - "Quadlet"
+    - "CNCF Sandbox"
+  license: "Apache-2.0"
+
+spec:
+  audience: "Beginners who have never used a container tool and can open a terminal, change directory and edit a text file."
+  difficulty: "Beginner"
+
+  # Podman Fundamentals is an Astrona course, not a certification exam.
+  # Podman was accepted into the CNCF as a Sandbox project on 21 January
+  # 2025. The domains and their weights below are Astrona's own.
+  examPreparation:
+    enabled: false
+
+  prerequisites:
+    - "Open a terminal, move between folders with cd and ls, and edit a text file."
+    - "A computer that can run the Astrona CLI with QEMU, for the playgrounds and labs."
+
+  learningOutcomes:
+    - "Explain what makes Podman different: no daemon and no root needed, on Linux and through podman machine on macOS and Windows."
+    - "Run, inspect and clean up containers, and pull, tag and push images with fully qualified names."
+    - "Explain rootless containers and user namespaces, and fix the permission and port problems they cause."
+    - "Build images from a Containerfile, keep data in volumes and bind mounts on an SELinux host, and pass passwords as secrets."
+    - "Connect containers on networks by name, publish ports, and group containers into pods."
+    - "Turn pods into Kubernetes YAML and back, and run containers as systemd services with Quadlet, health checks and auto-update."
+
+  # One stage per domain. Weights follow the path's own domain plan and add
+  # up to 100. Each stage's learningOutcomes are the module titles of its
+  # repository; the repository manifest lists one module per entry.
+  stages:
+    - id: "ATP027-STG001"
+      title: "Meet Podman"
+      description: "What Podman is (a daemonless, rootless engine for containers and pods), installing it on Linux, macOS and Windows, and a first look at the version, the host report, the store and the search registries."
+      weight: 10
+      learningOutcomes:
+        - "What Is Podman?"
+        - "Install Podman"
+        - "First Look Around"
+      maturity: draft
+      content:
+        - ref: ATS142
+          repository: "https://github.com/astrona-io/ATS142"
+          path: "."
+          version: "0.1.0"
+
+    - id: "ATP027-STG002"
+      title: "Containers And Images"
+      description: "Running, inspecting and removing containers, fully qualified image names, registries and registries.conf, coming from Docker with podman compose and the API socket, and cleaning up disk space."
+      weight: 20
+      learningOutcomes:
+        - "Running Containers"
+        - "Images And Registries"
+        - "Coming From Docker"
+        - "Cleaning Up"
+      maturity: draft
+      content:
+        - ref: ATS143
+          repository: "https://github.com/astrona-io/ATS143"
+          path: "."
+          version: "0.1.0"
+
+    - id: "ATP027-STG003"
+      title: "Rootless Containers"
+      description: "What rootless means, user namespaces with /etc/subuid, /etc/subgid and podman unshare, and the limits of rootless Podman: ports below 1024, pasta networking and the per-user store."
+      weight: 15
+      learningOutcomes:
+        - "What Rootless Means"
+        - "User Namespaces"
+        - "Rootless Limits"
+      maturity: draft
+      content:
+        - ref: ATS144
+          repository: "https://github.com/astrona-io/ATS144"
+          path: "."
+          version: "0.1.0"
+
+    - id: "ATP027-STG004"
+      title: "Building Images And Keeping Data"
+      description: "Building images from a Containerfile with podman build and Buildah, tagging and pushing them, volumes and bind mounts with SELinux labels, and secrets."
+      weight: 15
+      learningOutcomes:
+        - "Building With A Containerfile"
+        - "Volumes And Bind Mounts"
+        - "Secrets"
+      maturity: draft
+      content:
+        - ref: ATS145
+          repository: "https://github.com/astrona-io/ATS145"
+          path: "."
+          version: "0.1.0"
+
+    - id: "ATP027-STG005"
+      title: "Networking And Pods"
+      description: "Container networks and name resolution, published ports and common network setups, the pod idea with its shared network namespace, and working with pods."
+      weight: 20
+      learningOutcomes:
+        - "Networks"
+        - "Ports And Common Setups"
+        - "What Is A Pod?"
+        - "Working With Pods"
+      maturity: draft
+      content:
+        - ref: ATS146
+          repository: "https://github.com/astrona-io/ATS146"
+          path: "."
+          version: "0.1.0"
+
+    - id: "ATP027-STG006"
+      title: "Toward Kubernetes And Services"
+      description: "Kubernetes YAML with podman kube generate, play and down, systemd services with Quadlet (which replaces the deprecated podman generate systemd), health checks and podman auto-update."
+      weight: 20
+      learningOutcomes:
+        - "Podman And Kubernetes YAML"
+        - "Quadlet And systemd"
+        - "Health Checks And Auto-Update"
+      maturity: draft
+      content:
+        - ref: ATS147
+          repository: "https://github.com/astrona-io/ATS147"
+          path: "."
+          version: "0.1.0"
