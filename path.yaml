@@ -55,12 +55,23 @@ spec:
   stages:
     - id: "ATP027-STG001"
       title: "Meet Podman"
-      description: "What Podman is (a daemonless, rootless engine for containers and pods), installing it on Linux, macOS and Windows, and a first look at the version, the host report, the store and the search registries."
+      description: "What Podman is and where it comes from, how to install it on Linux, macOS and Windows and with Podman Desktop, and a first look at a rootless Podman setup."
       weight: 10
       learningOutcomes:
-        - "What Is Podman?"
-        - "Install Podman"
-        - "First Look Around"
+        - "Containers And Images"
+        - "Where Podman Comes From"
+        - "No Daemon And No Root"
+        - "The Containers Tool Family"
+        - "Podman And Docker"
+        - "Podman On Every System"
+        - "Install On Fedora"
+        - "Install On Debian And Ubuntu"
+        - "Install On macOS"
+        - "Install On Windows"
+        - "Podman Desktop"
+        - "Version, Info And A First Image"
+        - "Configuration Files"
+        - "Getting Help And Housekeeping"
       maturity: alpha
       content:
         - ref: ATS142
@@ -70,11 +81,17 @@ spec:
 
     - id: "ATP027-STG002"
       title: "Containers And Images"
-      description: "Running, inspecting and removing containers, fully qualified image names, registries and registries.conf, coming from Docker with podman compose and the API socket, and cleaning up disk space."
+      description: "Run, inspect and limit containers, look inside, move and push images to public and private registries, use Docker habits and Compose files with Podman, and free disk space safely."
       weight: 20
       learningOutcomes:
         - "Running Containers"
+        - "Working Inside Containers"
+        - "Environment, Entrypoint And Command"
+        - "Restart Policies And Resource Limits"
         - "Images And Registries"
+        - "Look Inside An Image"
+        - "Private Registries"
+        - "Save, Load And Multi-Arch Manifests"
         - "Coming From Docker"
         - "Cleaning Up"
       maturity: alpha
@@ -86,12 +103,17 @@ spec:
 
     - id: "ATP027-STG003"
       title: "Rootless Containers"
-      description: "What rootless means, user namespaces with /etc/subuid, /etc/subgid and podman unshare, and the limits of rootless Podman: ports below 1024, pasta networking and the per-user store."
+      description: "What rootless means, how user namespaces map container users to your own, and how to limit, secure and troubleshoot rootless containers."
       weight: 15
       learningOutcomes:
         - "What Rootless Means"
         - "User Namespaces"
+        - "Podman Unshare And User Namespace Modes"
         - "Rootless Limits"
+        - "Rootless Networking"
+        - "cgroups v2 Delegation"
+        - "Locking Down A Container"
+        - "Troubleshoot Rootless Errors"
       maturity: alpha
       content:
         - ref: ATS144
@@ -101,12 +123,18 @@ spec:
 
     - id: "ATP027-STG004"
       title: "Building Images And Keeping Data"
-      description: "Building images from a Containerfile with podman build and Buildah, tagging and pushing them, volumes and bind mounts with SELinux labels, and secrets."
+      description: "Build your own images with Containerfiles, multi-stage and multi-architecture builds and Buildah, keep data in volumes, back them up and use tmpfs and image mounts on an SELinux host, and hand settings and passwords to containers with env files, configuration files and secrets."
       weight: 15
       learningOutcomes:
         - "Building With A Containerfile"
+        - "Multi-Stage Builds"
+        - "Build Cache, .containerignore And Smaller Images"
+        - "Buildah Without A Containerfile"
+        - "Multi-Arch Builds"
         - "Volumes And Bind Mounts"
+        - "Volume Backups, tmpfs And Image Mounts"
         - "Secrets"
+        - "Env Files, Config Mounts And Secret Drivers"
       maturity: alpha
       content:
         - ref: ATS145
@@ -116,13 +144,17 @@ spec:
 
     - id: "ATP027-STG005"
       title: "Networking And Pods"
-      description: "Container networks and name resolution, published ports and common network setups, the pod idea with its shared network namespace, and working with pods."
+      description: "Podman networks, name resolution, internal networks and troubleshooting, publishing ports and rootless port forwarding, pods, init containers and pod limits."
       weight: 20
       learningOutcomes:
         - "Networks"
+        - "DNS, Internal Networks, Custom Subnets And Static IPs"
+        - "Troubleshoot Container Connectivity"
         - "Ports And Common Setups"
+        - "How Rootless Ports Work"
         - "What Is A Pod?"
         - "Working With Pods"
+        - "Infra Container, Init Containers, Selective Namespace Sharing, Pod Limits"
       maturity: alpha
       content:
         - ref: ATS146
@@ -132,12 +164,17 @@ spec:
 
     - id: "ATP027-STG006"
       title: "Toward Kubernetes And Services"
-      description: "Kubernetes YAML with podman kube generate, play and down, systemd services with Quadlet (which replaces the deprecated podman generate systemd), health checks and podman auto-update."
+      description: "Turn pods into Kubernetes YAML with settings, secrets and storage, run containers and whole applications as systemd services with Quadlet, debug them, and keep them healthy with health checks, auto-update and rollback."
       weight: 20
       learningOutcomes:
         - "Podman And Kubernetes YAML"
+        - "ConfigMaps, Secrets And Volumes In kube play"
         - "Quadlet And systemd"
+        - "More Quadlet Unit Types"
+        - "Debug Quadlet"
         - "Health Checks And Auto-Update"
+        - "Auto-Update Rollback And Health Actions"
+        - "Next Step: Kind On Podman"
       maturity: alpha
       content:
         - ref: ATS147
